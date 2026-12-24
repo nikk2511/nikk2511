@@ -217,5 +217,5 @@ A modern, responsive portfolio website showcasing my projects and skills with sm
 ---
 
 <div align="center">
-  <i>Last updated: December 23, 2026 at 10:38 AM IST
+  <i>Last updated: December 24, 2026 at 10:45 AM IST
 </div>
